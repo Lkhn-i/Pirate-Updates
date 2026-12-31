@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Pirate для Windows</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="download.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Pirate</h1>
+    <p class="platform">Для Windows 10 и 11 · x64</p>
+    <div id="action">
+      <a id="download" download="Pirate-Online.exe" hidden>Скачать установщик</a>
+      <button id="retry" hidden>Повторить загрузку</button>
+    </div>
+    <p id="status" role="status">Для скачивания откройте полную ссылку от владельца Pirate в браузере с JavaScript.</p>
+    <section id="help" hidden>
+      <h2>После скачивания</h2>
+      <p>Закройте Pirate, если он открыт, и запустите <strong>Pirate-Online.exe</strong> из папки «Загрузки».</p>
+      <p>Установщик скачает последнюю стабильную версию и проверит подпись. Оставьте окно открытым до завершения установки.</p>
+    </section>
+  </main>
+</body>
+</html>
